@@ -2,7 +2,7 @@
   const root = document.documentElement;
   const PREFS = {
     theme: { key: 'theme', attr: 'data-theme', default: 'light' },
-    font:  { key: 'font',  attr: 'data-font',  default: 'vt323' },
+    font:  { key: 'font',  attr: 'data-font',  default: 'ubuntu' },
   };
 
   function apply(kind, value) {

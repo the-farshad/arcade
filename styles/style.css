@@ -11,9 +11,9 @@
   --accent-2: #2b0a00;
   --error: #2b0a00;
 
-  --font: 'VT323', monospace;
-  --base-size: 22px;
-  --line-height: 1.4;
+  --font: 'Ubuntu', system-ui, sans-serif;
+  --base-size: 17px;
+  --line-height: 1.55;
   --measure: 720px;
 }
 
@@ -45,6 +45,7 @@
   --error: #8a2a14;
 }
 
+[data-font="vt323"]      { --font: 'VT323', monospace; --base-size: 22px; --line-height: 1.4; }
 [data-font="serif"]      { --font: 'Lora', Georgia, serif; --base-size: 18px; --line-height: 1.6; }
 [data-font="plex-serif"] { --font: 'IBM Plex Serif', Georgia, serif; --base-size: 18px; --line-height: 1.6; }
 [data-font="sans"]       { --font: 'Inter', system-ui, sans-serif; --base-size: 17px; --line-height: 1.55; }
